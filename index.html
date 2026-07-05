@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>lowkey — builds things for fun</title>
+  <meta name="description" content="side quests, shipped. a portfolio of for-fun projects by lowkey." />
+  <meta name="theme-color" content="#0a0a0d" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0d'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='18' fill='%238b5cf6' text-anchor='middle'%3E~%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="wordmark" href="#top">lowkey<span class="cursor">_</span></a>
+    <nav>
+      <a href="#projects">projects</a>
+      <a href="#lab">the lab</a>
+      <button id="term-btn" class="term-hint" title="open terminal">~</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="pre-title mono">// no real names, just builds</p>
+      <h1>i make <span id="rotator" class="accent">manhwa readers</span><br />for fun.</h1>
+      <p class="sub">
+        weekend builds, over-engineered jokes, and the occasional thing people
+        actually use. everything below was built because it sounded fun.
+      </p>
+      <p class="stats mono" id="stats">…</p>
+    </section>
+
+    <section id="projects">
+      <h2 class="mono">~/projects</h2>
+
+      <a class="feature card" href="https://yeonjae-rouge.vercel.app" target="_blank" rel="noreferrer">
+        <div class="feature-art" aria-hidden="true">
+          <span class="feature-hangul">연재</span>
+        </div>
+        <div class="feature-body">
+          <div class="card-top">
+            <h3>yeonjae</h3>
+            <span class="badge live">live</span>
+          </div>
+          <p>
+            a clean, dark manhwa / manhua / manga reader on the MangaDex API.
+            vertical + paged reading modes, follows with new-chapter alerts,
+            cross-device sync, comments, installable as an app.
+          </p>
+          <div class="tags mono">
+            <span>react</span><span>vite</span><span>supabase</span><span>mangadex api</span><span>pwa</span>
+          </div>
+          <span class="card-links mono">
+            <span class="link">visit ↗</span>
+            <span class="link alt" data-href="https://github.com/Wyldn/yeonjae">source</span>
+          </span>
+        </div>
+      </a>
+
+      <div class="grid" id="grid"><!-- cards injected --></div>
+    </section>
+
+    <section id="lab">
+      <h2 class="mono">~/lab <span class="muted">— private builds, still cooking</span></h2>
+      <div class="lab-list" id="lab-list"><!-- injected --></div>
+    </section>
+
+    <footer>
+      <p class="mono muted">
+        press <kbd>~</kbd> anywhere · <a href="https://github.com/Wyldn" target="_blank" rel="noreferrer">github</a>
+        · built lowkey, deployed loudly
+      </p>
+    </footer>
+  </main>
+
+  <div class="terminal hidden" id="terminal" role="dialog" aria-label="terminal">
+    <div class="term-window">
+      <div class="term-bar mono"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span> lowkey@web: ~</div>
+      <div class="term-out mono" id="term-out"></div>
+      <div class="term-line mono">
+        <span class="prompt">$</span>
+        <input id="term-in" autocomplete="off" spellcheck="false" aria-label="terminal input" />
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
